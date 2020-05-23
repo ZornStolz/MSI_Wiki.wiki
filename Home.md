@@ -29,4 +29,4 @@ Finalmente, la implementación donde se crea y se compila el esquema de BD, adem
 
 ***
 
-Go to 
+Go to [Indice](https://github.com/ZornStolz/MSI_Wiki/wiki/0.-Indice)
