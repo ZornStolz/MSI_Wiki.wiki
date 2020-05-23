@@ -1,6 +1,5 @@
 # Welcome to the MSI_Wiki!
 
-<h1 id="welcome-to-the-msi_wiki">Welcome to the MSI_Wiki!</h1>
 <h4 id="¿qué-es-el-diseño-de-base-de-datos">¿Qué es el diseño de base de datos?</h4>
 <p>El diseño de base de datos es un proceso fundamental y complejo que consiste en definir la estructura de los datos que debe tener un sistema de información, un buen diseño puede influir de forma directa en la eficiencia que obtendremos a la hora de almacenar, recuperar y analizar datos de la misma.</p>
 <h4 id="ventajas-del-diseño-de-una-base-de-datos">Ventajas del diseño de una base de datos</h4>
@@ -20,4 +19,5 @@
 <p>En tercer lugar, <strong>Diseño logico</strong>, fase donde buscamos traducir el modelo conceptual a un esquema lógico el cual identifica los comportamientos de los datos en la BD.</p>
 <p>En cuarto lugar, <strong>Diseño físico</strong>, fase en donde elegimos un  SGBD (<em>Sistemas de gestión de bases de datos</em>) concreto para implementar la BD. En esta etapa se busca adaptar el esquema lógico a las necesidades del SGBD para el perfecto funcionamiento de la BD.</p>
 <p>Finalmente, la implementación donde se crea y se compila el esquema de BD, además se ajustan los últimos parámetros para optimizar el buen rendimiento de la BD.</p>
-<p><img alt="alt text" src="http://reader.digitalbooks.pro/content/preview/books/35089/book/OEBPS/Images/IMG001.jpg"></p>
+
+![](http://reader.digitalbooks.pro/content/preview/books/35089/book/OEBPS/Images/IMG001.jpg)
