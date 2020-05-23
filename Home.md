@@ -1,3 +1,5 @@
+
+***
 # Welcome to the MSI_Wiki!
 
 <h4 id="¿qué-es-el-diseño-de-base-de-datos">¿Qué es el diseño de base de datos?</h4>
@@ -21,3 +23,4 @@
 <p>Finalmente, la implementación donde se crea y se compila el esquema de BD, además se ajustan los últimos parámetros para optimizar el buen rendimiento de la BD.</p>
 
 ![](https://1.bp.blogspot.com/-XH46vSukPOQ/VxP-2c8S1pI/AAAAAAAAAC0/S6dIhcZ8Ac0hIy5vAevpKGJjpgyHVWGmACK4B/s1600/Captura.JPG)
+***
