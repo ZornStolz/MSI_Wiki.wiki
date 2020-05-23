@@ -20,4 +20,4 @@
 <p>En cuarto lugar, <strong>Diseño físico</strong>, fase en donde elegimos un  SGBD (<em>Sistemas de gestión de bases de datos</em>) concreto para implementar la BD. En esta etapa se busca adaptar el esquema lógico a las necesidades del SGBD para el perfecto funcionamiento de la BD.</p>
 <p>Finalmente, la implementación donde se crea y se compila el esquema de BD, además se ajustan los últimos parámetros para optimizar el buen rendimiento de la BD.</p>
 
-![](http://reader.digitalbooks.pro/content/preview/books/35089/book/OEBPS/Images/IMG001.jpg)
+![](https://1.bp.blogspot.com/-XH46vSukPOQ/VxP-2c8S1pI/AAAAAAAAAC0/S6dIhcZ8Ac0hIy5vAevpKGJjpgyHVWGmACK4B/s1600/Captura.JPG)
