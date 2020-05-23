@@ -27,3 +27,5 @@ En cuarto lugar, **Diseño físico**, fase en donde elegimos un  SGBD (*Sistemas
 Finalmente, la implementación donde se crea y se compila el esquema de BD, además se ajustan los últimos parámetros para optimizar el buen rendimiento de la BD.
 
 ![alt text](http://reader.digitalbooks.pro/content/preview/books/35089/book/OEBPS/Images/IMG001.jpg)
+
+a
