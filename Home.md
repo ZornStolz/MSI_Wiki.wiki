@@ -31,3 +31,5 @@ Finalmente, se ajustan los parámetros necesarios y agregan mejoras para optimiz
 ***
 
 Go to [Indice](https://github.com/ZornStolz/MSI_Wiki/wiki/0.-Indice)
+
+Creado por: *[Juan David Vera](https://github.com/ZornStolz)* and [Juan David Hernández](https://github.com/juanher0825)
